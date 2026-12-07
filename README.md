@@ -25,22 +25,22 @@ Nanjing University of Information Science and Technology, Nanjin, Jiangsu Provin
 ### Overall Framework
 <p align="center">
   
-![HCMCNet Framework](image/overview.jpg)
+![FRHCNet Framework](image/整体架构.jpg)
 
 ### MambaConv Encoder
 <p align="center">
   
-![HCMCNet Framework](image/mc&local&pfhr.jpg)
+![FRHCNet Framework](image/mcblock.jpg)
 
-### STRM
+### DGHI
 <p align="center">
   
-![HCMCNet Framework](image/strm&vss.jpg)
+![FRHCNet Framework](image/dghi.jpg)
 ---
 
 
 ## 📦 Requirements
-The environment configuration can be set up following the guidelines provided by [ChangeMamba](https://github.com/ChenHongruixuan/ChangeMamba) and [TinyViM](https://github.com/xwmaxwma/TinyViM?utm_source=catalyzex.com).
+The environment configuration can be set up following the guidelines provided by [TinyViM](https://github.com/xwmaxwma/TinyViM?utm_source=catalyzex.com).
 
 
 ---
