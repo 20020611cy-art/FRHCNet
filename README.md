@@ -10,7 +10,7 @@
 
 Nanjing University of Information Science and Technology, Nanjin, Jiangsu Province, China
 
-[[Paper Link]].(https://ieeexplore.ieee.org/document/11826038))
+[[Paper Link]].(https://ieeexplore.ieee.org/document/11826038)
 </div>
 
 ---
